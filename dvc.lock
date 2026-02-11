@@ -1,0 +1,15 @@
+schema: '2.0'
+stages:
+  train:
+    cmd: python train.py
+    deps:
+    - path: train.py
+      hash: md5
+      md5: 3b5bd6c2470654636cb2230b944d8bfe
+      size: 570
+    params:
+      params.yaml:
+        train:
+          epochs: 15
+          n_estimators: 5
+          max_depth: 6
